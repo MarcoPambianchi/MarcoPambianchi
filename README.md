@@ -1,30 +1,26 @@
-# Bonjour, je suis Marco
+# Hello, I'm Marco
 
-J'ai commencé par un CFC de dessinateur en génie civil, puis je suis passé à l'informatique : réseaux, enseignement, et des études d'ingénieur à la HEIG-VD en parallèle du travail. J'ai ensuite passé plus de dix ans à l'État de Vaud, entre informatique, finances et organisation.
+I started as a civil engineering draughtsman, then moved to IT: networks, teaching, and engineering studies at HEIG-VD alongside work. I then spent more than ten years at the State of Vaud, in Switzerland, working across IT, finance and organisation.
 
-Aujourd'hui, je travaille chez Fedelia, dans les assurances sociales, où je cherche à rendre l'IA utile au quotidien. En février 2027, je commence un master en intelligence artificielle à UniDistance Suisse : il me reste beaucoup à apprendre sur la façon dont les modèles sont construits, entraînés et évalués.
+I now work at Fedelia, in Swiss social insurance, where I try to make AI useful in everyday work. In February 2027, I start a master's degree in artificial intelligence at UniDistance Suisse: I still have a lot to learn about how models are built, trained and evaluated.
 
-## Ce que vous trouverez ici
+## What you will find here
 
-Des projets personnels, à prendre comme des essais. Je les conçois et je les développe avec l'aide d'agents de programmation, et ils s'appuient sur beaucoup de logiciels libres écrits par d'autres.
+Personal projects, to be taken as experiments. I design and develop them with the help of coding agents, and they rely on a lot of open source software written by others.
 
-- [dreame-aqua10-mcp](https://github.com/MarcoPambianchi/dreame-aqua10-mcp) : un serveur MCP pour qu'un assistant IA pilote un robot aspirateur.
-- [SM-Sentinel](https://github.com/MarcoPambianchi/SM-Sentinel) : suit l'évolution des normes suisses de cyberadministration (eCH) et explique les changements avec une IA.
-- [limesurvey-langchain-agent](https://github.com/MarcoPambianchi/limesurvey-langchain-agent) : un assistant qui répond en langage naturel à des questions sur des enquêtes LimeSurvey.
-- [videocalltizen](https://github.com/MarcoPambianchi/videocalltizen) : un prototype de visioconférence sur téléviseur, pensé pour une personne peu à l'aise avec la technique.
+- [dreame-aqua10-mcp](https://github.com/MarcoPambianchi/dreame-aqua10-mcp): an MCP server that lets an AI assistant control a robot vacuum.
+- [SM-Sentinel](https://github.com/MarcoPambianchi/SM-Sentinel): follows changes in the Swiss e-government standards (eCH) and explains them with AI.
+- [limesurvey-langchain-agent](https://github.com/MarcoPambianchi/limesurvey-langchain-agent): an assistant that answers questions about LimeSurvey surveys in plain language.
+- [videocalltizen](https://github.com/MarcoPambianchi/videocalltizen): a prototype for video calls on a TV, designed for someone who is not comfortable with technology.
 
-À côté, je travaille sur un assistant personnel qui réunit plusieurs agents, la voix, la vision et une mémoire à long terme.
+I am also working on a personal assistant that combines several agents, voice, vision and long-term memory.
 
-## Et l'humain, dans tout ça ?
+## And what about people?
 
-C'est le nom de [ma chaîne YouTube](https://www.youtube.com/@MarcoPambianchi) : des films tirés de livres et d'études, surtout sur l'IA et ce qu'elle change pour nous.
+On [my YouTube channel](https://www.youtube.com/@MarcoPambianchi), "Et l'humain, dans tout ça ?" (in French), I publish films based on books and studies, mostly about AI and what it changes for us.
 
-## Me trouver
+## Where to find me
 
 [YouTube](https://www.youtube.com/@MarcoPambianchi) · [LinkedIn](https://www.linkedin.com/in/marcopambianchi/) · [ORCID](https://orcid.org/0009-0007-6573-731X)
 
-Une erreur, une idée, une question ? Ouvrez une *issue* sur le projet concerné, vos retours m'aident à progresser.
-
----
-
-**In English:** I started as a civil engineering draughtsman, then moved to IT and trained as an engineer in Switzerland. I now work on making AI useful in everyday work, and I start an MSc in Artificial Intelligence in February 2027. The projects here are personal experiments, built with the help of coding agents and a lot of open source software. Feedback is welcome.
+A mistake, an idea, a question? Open an issue on the project concerned: your feedback helps me improve.
